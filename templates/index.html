@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ Chatbot — CodeAlpha AI</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+</head>
+<body>
+  <div class="chat-shell">
+    <header class="chat-header">
+      <div>
+        <span class="badge">CodeAlpha AI • Task 2</span>
+        <h1>Intelligent FAQ Chatbot</h1>
+        <p>Powered by NLTK preprocessing &amp; TF-IDF Cosine Similarity</p>
+      </div>
+      <div class="category-pills">
+        {% for cat in categories %}
+          <span class="pill">{{ cat }}</span>
+        {% endfor %}
+      </div>
+    </header>
+
+    <main id="chatWindow" class="chat-window">
+      <div class="msg bot">
+        <div class="bubble">
+          <p>Hi! Ask me anything about onboarding, internship tasks, GitHub submissions, certificates, billing, or technical support.</p>
+          <div class="quick-chips">
+            {% for q in sample_questions %}
+              <button class="chip" type="button" data-question="{{ q }}">{{ q }}</button>
+            {% endfor %}
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <form id="chatForm" class="chat-input-bar">
+      <input
+        id="userInput"
+        type="text"
+        placeholder="Ask a question (e.g., How many tasks do I need to complete?)..."
+        autocomplete="off"
+        required
+      />
+      <button type="submit" id="sendBtn">Send</button>
+    </form>
+  </div>
+
+  <script src="{{ url_for('static', filename='chat.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,142 @@
+[
+  {
+    "id": "faq-01",
+    "category": "Getting Started",
+    "question": "How do I create an account or sign up?",
+    "keywords": "register signup account create join",
+    "answer": "Click the 'Sign Up' button on the homepage, enter your email address and a strong password, and verify your email via the confirmation link sent to your inbox."
+  },
+  {
+    "id": "faq-02",
+    "category": "Getting Started",
+    "question": "How do I reset my forgotten password?",
+    "keywords": "forgot password reset login recover access",
+    "answer": "Select 'Forgot Password?' on the login screen, enter your registered email address, and follow the time-limited reset link sent to you."
+  },
+  {
+    "id": "faq-03",
+    "category": "Internship & Tasks",
+    "question": "How many tasks do I need to complete for the internship certificate?",
+    "keywords": "minimum tasks required certificate completion criteria",
+    "answer": "To be eligible for the internship completion certificate, participants must complete a minimum of two or three assigned domain tasks. Completing only one task is marked incomplete."
+  },
+  {
+    "id": "faq-04",
+    "category": "Internship & Tasks",
+    "question": "How should I name my GitHub repository for project submissions?",
+    "keywords": "github repository naming convention format codealpha",
+    "answer": "Upload your complete source code to a public GitHub repository following the naming format `CodeAlpha_ProjectName` (for example, `CodeAlpha_FAQChatbot`)."
+  },
+  {
+    "id": "faq-05",
+    "category": "Internship & Tasks",
+    "question": "How and where do I submit my completed projects?",
+    "keywords": "submit task submission form whatsapp link",
+    "answer": "Submit your completed tasks exclusively through the official Submission Form shared in your respective WhatsApp group before the deadline, including your GitHub repo and LinkedIn video links."
+  },
+  {
+    "id": "faq-06",
+    "category": "Internship & Tasks",
+    "question": "Do I need to post a video explanation on LinkedIn?",
+    "keywords": "linkedin video demo explanation tag codealpha",
+    "answer": "Yes. Interns are instructed to post a short video explanation demonstrating their project on LinkedIn along with the GitHub repository link and tag @CodeAlpha."
+  },
+  {
+    "id": "faq-07",
+    "category": "Certificates & Perks",
+    "question": "What perks are included in the AI internship program?",
+    "keywords": "benefits perks offer letter certificate recommendation placement",
+    "answer": "Perks include an Internship Offer Letter, QR-Verified Completion Certificate, Unique ID Certificate, performance-based Letter of Recommendation, Resume Building Support, and Job/Placement Support."
+  },
+  {
+    "id": "faq-08",
+    "category": "Certificates & Perks",
+    "question": "How can employers verify my completion certificate?",
+    "keywords": "qr verify authentic certificate unique id validation",
+    "answer": "Every completion certificate includes a scannable QR code and a Unique Certificate ID that employers can verify directly on the official verification portal."
+  },
+  {
+    "id": "faq-09",
+    "category": "Certificates & Perks",
+    "question": "When will I receive my Letter of Recommendation?",
+    "keywords": "lor letter recommendation performance issue time",
+    "answer": "Letters of Recommendation are issued based on overall project quality and timely completion after final task evaluations are completed at the end of the cohort."
+  },
+  {
+    "id": "faq-10",
+    "category": "Technical Support",
+    "question": "Which programming languages and libraries are recommended for AI tasks?",
+    "keywords": "python libraries nltk spacy pytorch tensorflow opencv",
+    "answer": "Python 3.10+ is recommended along with standard AI/ML libraries such as NLTK, SpaCy, scikit-learn, PyTorch or TensorFlow, OpenCV, music21, and Flask or Streamlit for UIs."
+  },
+  {
+    "id": "faq-11",
+    "category": "Technical Support",
+    "question": "Can I use free APIs or pre-trained models for my projects?",
+    "keywords": "pretrained yolo faster rcnn free translation api",
+    "answer": "Yes! Using pre-trained models like YOLOv8 or Faster R-CNN and translation APIs such as Google Translate or Microsoft Translator is explicitly encouraged."
+  },
+  {
+    "id": "faq-12",
+    "category": "Technical Support",
+    "question": "My application fails to install Python packages. How do I fix dependency issues?",
+    "keywords": "pip install error virtual environment venv requirements",
+    "answer": "Create a clean Python virtual environment using `python -m venv .venv`, activate it, upgrade pip (`python -m pip install --upgrade pip`), and then run `pip install -r requirements.txt`."
+  },
+  {
+    "id": "faq-13",
+    "category": "Technical Support",
+    "question": "Do I need a dedicated GPU to run the deep learning tasks?",
+    "keywords": "gpu cuda cpu hardware requirements memory",
+    "answer": "A GPU accelerates training and real-time video inference, but all tasks can also run on a standard CPU using lightweight architectures or pre-trained weights like YOLOv8-nano."
+  },
+  {
+    "id": "faq-14",
+    "category": "Billing & Pricing",
+    "question": "What payment methods do you accept for premium plans?",
+    "keywords": "payment credit card debit upi paypal stripe billing",
+    "answer": "We accept major credit and debit cards, UPI, net banking, and PayPal. All transactions are processed over TLS-encrypted payment gateways."
+  },
+  {
+    "id": "faq-15",
+    "category": "Billing & Pricing",
+    "question": "What is your refund and cancellation policy?",
+    "keywords": "refund cancel subscription money back policy",
+    "answer": "You can cancel a subscription anytime from Account Settings. Paid plans are eligible for a full refund within 14 days of initial purchase if certificate benefits have not been claimed."
+  },
+  {
+    "id": "faq-16",
+    "category": "Billing & Pricing",
+    "question": "How do I download my payment invoice or receipt?",
+    "keywords": "invoice receipt tax billing download pdf",
+    "answer": "Navigate to Dashboard -> Billing History, select the relevant transaction, and click 'Download PDF Invoice'."
+  },
+  {
+    "id": "faq-17",
+    "category": "Privacy & Security",
+    "question": "Is my personal data and submitted code kept secure?",
+    "keywords": "security privacy data encryption gdpr protection",
+    "answer": "Yes. Personal information is encrypted at rest and in transit, and we never sell user data to third parties. Public GitHub repos are only used for evaluation."
+  },
+  {
+    "id": "faq-18",
+    "category": "Privacy & Security",
+    "question": "How can I enable two-factor authentication on my account?",
+    "keywords": "2fa two factor authentication security otp",
+    "answer": "Go to Account Settings -> Security -> Two-Factor Authentication and scan the QR code using an authenticator app such as Google Authenticator or Authy."
+  },
+  {
+    "id": "faq-19",
+    "category": "Contact & Support",
+    "question": "How can I contact the support team for urgent questions?",
+    "keywords": "contact support email whatsapp helpdesk reach",
+    "answer": "You can reach the support team via email at services@codealpha.tech or services.codealpha@gmail.com, or message WhatsApp support at +91 9336576683."
+  },
+  {
+    "id": "faq-20",
+    "category": "Contact & Support",
+    "question": "What are the typical support response hours?",
+    "keywords": "hours response time availability weekend support",
+    "answer": "Our support team responds Monday through Saturday between 9:00 AM and 6:00 PM IST, typically within 24 business hours."
+  }
+]
